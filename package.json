@@ -1,7 +1,7 @@
 {
-  "name": "all-contributors-types",
+  "name": "@all-contributors/contribution-types",
   "version": "0.1.0",
-  "description": "The contribution types supported by All Contributors, as data. 🔣",
+  "description": "All contribution types supported by All Contributors.",
   "homepage": "https://allcontributors.org",
   "repository": {
     "type": "git",

@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for your interest in contributing to `all-contributors-types`! 🔣
+Thanks for your interest in contributing to `@all-contributors/contribution-types`! 🔣
 
 > After this page, see [DEVELOPMENT.md](./DEVELOPMENT.md) for local development instructions.
 
