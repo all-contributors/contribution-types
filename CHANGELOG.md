@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.2.0](https://github.com/all-contributors/contribution-types/compare/0.1.0...v0.2.0) (2026-11-29)
+
+
+### ⚠ BREAKING CHANGES
+
+* update package name to `@all-contributors/contribution-types` ([#151](https://github.com/all-contributors/contribution-types/issues/151))
+
+### 🚀 Features
+
+* update package name to `@all-contributors/contribution-types` ([#151](https://github.com/all-contributors/contribution-types/issues/151)) ([87cda69](https://github.com/all-contributors/contribution-types/commit/87cda69f8c9035a03d6d2330a4daec55fd08b70e))
+
 ## 0.1.0 (2026-10-05)
 
 ### Features
