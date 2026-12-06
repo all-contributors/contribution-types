@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/all-contributors/contribution-types/compare/v0.2.0...v0.2.1) (2026-12-06)
+
+
+### 🩹 Bug Fixes
+
+* match engines.node range to @all-contributors/cli ([#165](https://github.com/all-contributors/contribution-types/issues/165)) ([8090bd4](https://github.com/all-contributors/contribution-types/commit/8090bd4b7ff34876c4017fd6b8a5d91c5ef854d7))
+
 ## [0.2.0](https://github.com/all-contributors/contribution-types/compare/0.1.0...v0.2.0) (2026-11-29)
 
 
