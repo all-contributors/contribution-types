@@ -35,7 +35,7 @@
     "*": "oxfmt --no-error-on-unmatched-pattern"
   },
   "devDependencies": {
-    "@all-contributors/cli": "7.1.0",
+    "@all-contributors/cli": "7.2.0",
     "@eslint-community/eslint-plugin-eslint-comments": "4.8.1",
     "@eslint/js": "10.0.1",
     "@eslint/markdown": "9.0.0",
