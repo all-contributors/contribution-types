@@ -186,8 +186,8 @@ importers:
   .:
     devDependencies:
       '@all-contributors/cli':
-        specifier: 7.2.1
-        version: 7.2.1
+        specifier: 7.2.2
+        version: 7.2.2
       '@eslint-community/eslint-plugin-eslint-comments':
         specifier: 4.8.1
         version: 4.8.1(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0))
@@ -266,8 +266,8 @@ importers:
 
 packages:
 
-  '@all-contributors/cli@7.2.1':
-    resolution: {integrity: sha512-TvZYoCPRwjXG/IQzrKCgoFkEkqnKjGz+DemRPU8czjOYs2qTLo7NlNPuHj55IOuFY5r1/Szan2MW7D67k0Di6Q==}
+  '@all-contributors/cli@7.2.2':
+    resolution: {integrity: sha512-dFvFwp88uxUQff4dLBO1QnerUVpJgIXRwW50rv8yiziH2QWAiRLEKHGcqwCJxl4xxRWYLflj8H0TFAZ7zp3ZxQ==}
     engines: {node: '>=22.22.0'}
     hasBin: true
 
@@ -2926,7 +2926,7 @@ packages:
 
 snapshots:
 
-  '@all-contributors/cli@7.2.1':
+  '@all-contributors/cli@7.2.2':
     dependencies:
       '@all-contributors/contribution-types': 0.2.1
       '@clack/prompts': 1.9.0
